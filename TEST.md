@@ -4,14 +4,7 @@
 **ボールド**
 _斜体_
 `コード
-<!DOCTYPE html>
-<html>
-<head>
-</head>
-<body>
-</body>
-</html>
-ここまで
+<style background="#fff">ここまで</style>
 
 `
 
